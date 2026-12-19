@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f3f2ee">
+  <meta name="description" content="Rohit More — Software Engineer. A personal profile.">
+  <title>Rohit More — Software Engineer</title>
+  <script>
+    try {
+      if (localStorage.getItem('profile-theme') === 'dark') {
+        document.documentElement.classList.add('dark');
+      }
+    } catch (error) {
+      // Theme still works for this visit when storage is unavailable.
+    }
+  </script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <main class="profile-card" aria-labelledby="profile-name">
+    <header class="card-top">
+      <button class="theme-toggle" id="theme-toggle" type="button" aria-pressed="false" aria-label="Switch to dark mode">
+        <svg class="theme-icon" id="theme-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <circle cx="12" cy="12" r="4"></circle>
+          <path d="M12 2v2m0 16v2M4.93 4.93l1.42 1.42m11.3 11.3 1.42 1.42M2 12h2m16 0h2M4.93 19.07l1.42-1.42m11.3-11.3 1.42-1.42"></path>
+        </svg>
+        <span id="theme-label">Light mode</span>
+      </button>
+    </header>
+
+    <section class="profile-content">
+      <div class="avatar-wrap" aria-hidden="true"><span class="initials">RM</span></div>
+      <p class="eyebrow">Personal profile</p>
+      <h1 id="profile-name">Rohit More</h1>
+      <p class="role">Software Engineer</p>
+      <div class="divider" role="presentation"></div>
+      <h2 class="skills-heading">Technical skills</h2>
+      <div class="skills" aria-label="Technical skills">
+        <span class="skill">TypeScript</span>
+        <span class="skill">Node.js</span>
+        <span class="skill">React</span>
+      </div>
+      <footer class="contact">
+        <div class="divider" role="presentation"></div>
+        <h2 class="skills-heading">Contact</h2>
+        <div class="contact-row">
+          <a class="email" href="mailto:rohitmore.dev@gmail.com">rohitmore.dev@gmail.com</a>
+          <button class="copy-button" id="copy-email" type="button" aria-label="Copy email address rohitmore.dev@gmail.com">Copy Email</button>
+        </div>
+        <p class="copy-status" id="copy-status" aria-live="polite" aria-atomic="true"></p>
+      </footer>
+    </section>
+  </main>
+</body>
+</html>
